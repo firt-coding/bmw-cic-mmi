@@ -52,8 +52,7 @@ static const char kCplWords[] =
     "Conectar|Desconectar|Autoinicio|Registros|Inicio:| Registro:|sí|no|espera|bloqueo|HMI ausente|USB ausente|pausa\n"   /* es */
     "Verbinden|Loskoppelen|Auto-openen|Logbestanden|Auto:| Log:|aan|uit|wacht|crash|HMI ontbreekt|USB ontbreekt|pauze\n"   /* nl */
     "Ligar|Desligar|Início auto|Registos|Início:| Registo:|sim|não|espera|falha|HMI ausente|USB ausente|pausa\n"   /* pt */
-    "Połącz|Rozłącz|Autostart|Logi|Autostart:| Logi:|wł.|wył.|czeka|awaria|brak HMI|brak USB|pauza\n";  /* pl */
-
+    "Зачепити|Одчепити|Само|Записы|Само:| Записы:|є|нє|чекать|гепнуло|нема HMI|нема USB|пауза\n"; /* pl */
 /* Appends word (CPL_W_*) in lang to out (at most cap - 1 bytes in all); returns the new length. */
 static unsigned cpl_word_put(char *out, unsigned len, unsigned cap, int word, int lang) {
     const char *s = kCplWords;
